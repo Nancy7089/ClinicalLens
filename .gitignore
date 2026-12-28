@@ -1,0 +1,46 @@
+# Hackathon data and generated outputs (never upload data)
+*.csv
+*.duckdb
+*.duckdb.wal
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Secrets and environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Python / virtual environments / test caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.streamlit/
+
+# Markdown files (ignore agent notes, logs, and scratch docs; keep main ones)
+*.md
+!README.md
+!DECISIONS.md
+!docs/**/*.md
+
+# Local AI agent folders and configs
+.claude/
+.cursor/
+.cursorrules
+.gemini/
+.codex/
+.github/copilot-instructions.md
+.aider*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
